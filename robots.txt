@@ -1,0 +1,3 @@
+# Testphase: nicht indexieren. Vor dem Launch ersetzen (siehe ITERATIONEN.md).
+User-agent: *
+Disallow: /

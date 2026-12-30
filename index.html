@@ -3,11 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>THE'O · Website-Prototyp (Pilotenden)</title>
+<title>THE’O · Du musst nicht alles wissen</title>
 <meta name="robots" content="noindex, nofollow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="THE’O ist eine App mit kurzen, begründeten Ideen für schwierige Momente mit deinem Kind. Jetzt suchen wir Familien für den Pilot.">
 <style>
+@font-face{font-family:Figtree;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/figtree-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/figtree-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-style:normal;font-weight:800;font-display:swap;src:url(fonts/figtree-latin-800-normal.woff2) format('woff2')}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#f6f4ec;color:#15333b;font-family:'Avenir Next',Figtree,'Segoe UI',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -55,6 +60,25 @@ img,svg{max-width:100%}
 .err{font-size:14px;font-weight:700;color:#a3361b}
 .badge{width:56px;height:56px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
 .linkbtn{align-self:flex-start;min-height:44px;border:none;background:transparent;padding:0;font:inherit;font-weight:700;text-decoration:underline;color:#15333b;cursor:pointer}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.legal{max-width:760px;margin:0 auto;padding:56px 20px 88px;display:flex;flex-direction:column;gap:14px}
+.legal .eyebrow{margin:0;font-size:14px;font-weight:700;color:#237a72}
+.legal h1{margin:0 0 6px;font-size:clamp(34px,5vw,52px);line-height:1.1;letter-spacing:-.035em;font-weight:800}
+.legal h2{margin:22px 0 0;font-size:21px;line-height:1.25;letter-spacing:-.01em;font-weight:800}
+.legal p{margin:0;color:#2c4a52}
+.legal .lead{font-size:19px;color:#42606a}
+.legal .mail{font-size:26px;font-weight:800}.legal .mail a{text-decoration-thickness:3px}
+.legal .draft{border-radius:14px;background:#fbecc8;color:#5c4209;padding:12px 14px;font-size:15px;font-weight:700}
+.legal .note{font-size:15px;color:#42606a}
+.legal .stand{margin-top:20px;font-size:14px;color:#546b6e}
+.legal .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px;margin:8px 0}
+.legal .card{background:#fffefa;border:1px solid rgba(21,51,59,.13);border-radius:20px;padding:20px}
+.legal .card h2{margin:0 0 6px;font-size:18px}
+.legal .urgent{border:1px solid rgba(21,51,59,.13);border-radius:20px;padding:20px;margin-top:8px}
+.legal .urgent h2{margin:0 0 6px;font-size:18px;color:#a3541f}
+.legal .facts{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:10px 20px;margin:8px 0;background:#fffefa;border:1px solid rgba(21,51,59,.13);border-radius:20px;padding:20px}
+.legal .facts dt{font-weight:800}.legal .facts dd{margin:0;color:#2c4a52}
+@media (max-width:560px){.legal .facts{grid-template-columns:1fr;gap:2px}.legal .facts dd{margin-bottom:10px}}
 details summary{list-style:none}details summary::-webkit-details-marker{display:none}
 details summary::after{content:'+';margin-left:auto;font-weight:800;font-size:20px}
 details[open] summary::after{content:'–'}
@@ -248,8 +272,8 @@ details[open] summary::after{content:'–'}
 <div style="border: 1px solid rgba(21,51,59,.13); border-radius: 23px; padding: 36px; display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-size: 14px; font-weight: 700; color: #237a72">Für Fachpersonen</p>
 <h2 style="margin: 0; font-size: 28px; line-height: 1.2; letter-spacing: -.03em; font-weight: 800">Sie arbeiten mit Familien? Geben Sie den Pilot weiter.</h2>
-<p style="margin: 0; color: #42606a">Mütter- und Väterberatung, Kita, Hebammen: Ein Link oder ein Flyer genügt.</p>
-<div><a href="#kontakt" style="display: inline-flex; align-items: center; min-height: 48px; padding: 12px 20px; border-radius: 15px; border: 1px solid #bccac4; background: rgba(255,255,255,.5); font-weight: 800; font-size: 15px; text-decoration: none">Flyer anfordern</a></div>
+<p style="margin: 0; color: #42606a">Mütter- und Väterberatung, Kita, Hebammen: Teilen Sie unser Instagram-Profil @theo.familie oder den Link zur Pilot-Seite.</p>
+<div><a href="https://www.instagram.com/theo.familie/" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; min-height: 48px; padding: 12px 20px; border-radius: 15px; border: 1px solid #bccac4; background: rgba(255,255,255,.5); font-weight: 800; font-size: 15px; text-decoration: none">Instagram-Profil teilen</a></div>
 </div>
 <div style="border: 1px solid rgba(21,51,59,.13); border-radius: 23px; padding: 36px; display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-size: 14px; font-weight: 700; color: #a3541f">Wenn es dringend ist</p>
@@ -313,7 +337,7 @@ details[open] summary::after{content:'–'}
 <section style="padding: 0 20px 28px">
 <div style="display: flex; gap: 14px; align-items: center; border: 1px dashed #9fb3ad; border-radius: 22px; padding: 18px">
 <span style="width: 52px; height: 52px; border-radius: 50%; background: #e7ebe5; flex: 0 0 auto"></span>
-<span style="display: flex; flex-direction: column"><span style="font-weight: 800">[Name]</span><span style="font-size: 15px; color: #42606a">[Rolle] · [E-Mail]</span></span>
+<span style="display: flex; flex-direction: column"><span style="font-weight: 800">[Name]</span><span style="font-size: 15px; color: #42606a">[Rolle] · <a href="mailto:info@1fach.ch">info@1fach.ch</a></span></span>
 </div>
 </section>
 
@@ -360,6 +384,7 @@ details[open] summary::after{content:'–'}
 <label for="plz">Postleitzahl</label>
 <span style="font-size: 14px; color: #546b6e; margin-top: -4px">[Nur, falls der Pilot regional begrenzt ist]</span>
 <input id="plz" name="plz" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="4" style="width: 140px">
+<span class="err" data-err="plz" hidden>Bitte gib eine Schweizer Postleitzahl mit vier Ziffern an.</span>
 </div>
 
 <div class="fld">
@@ -367,9 +392,9 @@ details[open] summary::after{content:'–'}
 <select id="quelle" name="quelle">
 <option value="">Bitte wählen</option>
 <option value="fachperson">Mütter- und Väterberatung, Kita oder Hebamme</option>
-<option value="flyer">Flyer</option>
+<option value="instagram">Instagram</option>
 <option value="bekannte">Freunde oder Familie</option>
-<option value="internet">Internet oder soziale Medien</option>
+<option value="internet">Andere Website oder Suche</option>
 <option value="anders">Anders</option>
 </select>
 </div>
@@ -380,21 +405,22 @@ details[open] summary::after{content:'–'}
 </div>
 
 <p style="margin: 0; font-size: 14px; color: #42606a; line-height: 1.5">Wir fragen nicht nach dem Namen deines Kindes und nicht nach Gesundheitsangaben. Bitte schreib uns so etwas auch nicht.</p>
-<p style="margin: 0; font-size: 13px; color: #546b6e">Prototyp: Es werden keine Daten gesendet oder gespeichert.</p>
+<div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+<div id="fSendErr" role="alert" hidden style="border-radius: 14px; background: #fbe7dc; color: #7a2e0c; padding: 12px 14px; font-size: 15px; font-weight: 700"><span data-reason>Das Senden hat nicht geklappt.</span> Schreib uns bitte an <a href="mailto:info@1fach.ch" style="color: #7a2e0c">info@1fach.ch</a>.</div>
 <button type="submit" class="btn-dark" style="min-height: 56px; border: none; font-size: 17px; cursor: pointer; width: 100%">Anmelden</button>
 </form>
 
 <div id="okFit" role="status" hidden style="display: flex; flex-direction: column; gap: 16px">
 <span class="badge" style="background: #e3f1e8"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f6b64" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>
 <h2 style="margin: 0; font-size: 30px; line-height: 1.12; letter-spacing: -.03em; font-weight: 800">Danke, <span data-out="name"></span>. Du bist angemeldet.</h2>
-<p style="margin: 0; color: #42606a">Eine Bestätigung ist unterwegs an <strong style="color: #15333b" data-out="email"></strong>.</p>
+<p data-confirm hidden style="margin: 0; color: #42606a">Eine Bestätigung ist unterwegs an <strong style="color: #15333b" data-out="email"></strong>.</p>
 <div style="border: 1px solid rgba(21,51,59,.13); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 8px">
 <span style="font-weight: 800">So geht es weiter</span>
 <span style="color: #42606a">1. Wir melden uns [innert x Tagen] für ein kurzes Kennenlernen.</span>
 <span style="color: #42606a">2. Dabei klären wir die Einwilligung und installieren die App.</span>
 <span style="color: #42606a">3. Dann nutzt ihr THE’O etwa 14 Tage.</span>
 </div>
-<p style="margin: 0; font-size: 15px; color: #42606a">Fragen? [Ansprechperson, E-Mail]</p>
+<p style="margin: 0; font-size: 15px; color: #42606a">Fragen? <a href="mailto:info@1fach.ch">info@1fach.ch</a></p>
 <button type="button" class="linkbtn" data-edit>Angaben ändern</button>
 <a class="btn-ghost" href="#start">Zur Startseite</a>
 </div>
@@ -675,24 +701,6 @@ details[open] summary::after{content:'–'}
 <h1 style="margin: 0; font-size: clamp(34px,5vw,56px); line-height: 1.1; letter-spacing: -.035em; font-weight: 800">Themenseite</h1>
 <p style="margin: 0; font-size: 18px; color: #42606a">Anziehen, Abschied in der Kita und Erschöpfung: Inhalt wie Website V2, am Ende mit Hinweis auf den Pilot.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn-dark" href="#pilot">Beim Pilot mitmachen</a><a class="btn-ghost" href="#start">Zur Startseite</a></div>
-</section></div><div class="page" data-page="kontakt" hidden>
-<section style="max-width: 760px; margin: 0 auto; padding: 72px 20px 96px; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; color: #237a72">Im Prototyp noch nicht ausgebaut</p>
-<h1 style="margin: 0; font-size: clamp(34px,5vw,56px); line-height: 1.1; letter-spacing: -.035em; font-weight: 800">Kontakt</h1>
-<p style="margin: 0; font-size: 18px; color: #42606a">Formular wie Website V2, mit neuer Auswahl «Investor/in». Hier auch: Flyer für Fachpersonen anfordern.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn-dark" href="#pilot">Beim Pilot mitmachen</a><a class="btn-ghost" href="#start">Zur Startseite</a></div>
-</section></div><div class="page" data-page="datenschutz" hidden>
-<section style="max-width: 760px; margin: 0 auto; padding: 72px 20px 96px; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; color: #237a72">Im Prototyp noch nicht ausgebaut</p>
-<h1 style="margin: 0; font-size: clamp(34px,5vw,56px); line-height: 1.1; letter-spacing: -.035em; font-weight: 800">Datenschutz</h1>
-<p style="margin: 0; font-size: 18px; color: #42606a">Text wie Website V2, ergänzt um den Pilot. [Offen: was erhoben wird, Einwilligung, Austritt]</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn-dark" href="#pilot">Beim Pilot mitmachen</a><a class="btn-ghost" href="#start">Zur Startseite</a></div>
-</section></div><div class="page" data-page="impressum" hidden>
-<section style="max-width: 760px; margin: 0 auto; padding: 72px 20px 96px; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; color: #237a72">Im Prototyp noch nicht ausgebaut</p>
-<h1 style="margin: 0; font-size: clamp(34px,5vw,56px); line-height: 1.1; letter-spacing: -.035em; font-weight: 800">Impressum</h1>
-<p style="margin: 0; font-size: 18px; color: #42606a">[Offen: Betreiber der Website und des Pilots]</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn-dark" href="#pilot">Beim Pilot mitmachen</a><a class="btn-ghost" href="#start">Zur Startseite</a></div>
 </section></div><div class="page" data-page="fr" hidden>
 <section style="max-width: 760px; margin: 0 auto; padding: 72px 20px 96px; display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-size: 14px; font-weight: 700; color: #237a72">Im Prototyp noch nicht ausgebaut</p>
@@ -700,6 +708,84 @@ details[open] summary::after{content:'–'}
 <p style="margin: 0; font-size: 18px; color: #42606a">La version française suivra. Le pilote se déroule en allemand.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn-dark" href="#pilot">Beim Pilot mitmachen</a><a class="btn-ghost" href="#start">Zur Startseite</a></div>
 </section></div>
+<div class="page" data-page="kontakt" hidden>
+<section class="legal">
+<p class="eyebrow">Kontakt</p>
+<h1>Schreib uns.</h1>
+<p class="lead">Für Fragen zum Pilot, für Fachpersonen und für Investoren und Partner gibt es eine Adresse:</p>
+<p class="mail"><a href="mailto:info@1fach.ch">info@1fach.ch</a></p>
+<div class="cards">
+<div class="card"><h2>Familien</h2><p>Fragen zum Pilot oder zur Anmeldung. Wer mitmachen will, meldet sich am einfachsten direkt über die <a href="#pilot">Pilot-Seite</a>.</p></div>
+<div class="card"><h2>Fachpersonen</h2><p>Du arbeitest mit Familien und möchtest den Pilot weitergeben? Teile unser Instagram-Profil <a href="https://www.instagram.com/theo.familie/" target="_blank" rel="noopener noreferrer">@theo.familie</a> oder einen Beitrag daraus mit den Familien.</p></div>
+<div class="card"><h2>Investoren und Partner</h2><p>Schreib uns mit dem Betreff «Investor/in» oder «Institution». Unterlagen auf Anfrage.</p></div>
+</div>
+<p>Auf Instagram: <a href="https://www.instagram.com/theo.familie/" target="_blank" rel="noopener noreferrer">@theo.familie</a></p>
+<p class="note">Bitte schick uns keine Gesundheitsangaben und keine vertraulichen Angaben über Kinder.</p>
+<div class="urgent"><h2>Wenn es dringend ist</h2><p>THE’O ist kein Krisendienst. Bei unmittelbarer Gefahr: <a href="tel:144">144</a> (Sanität) oder <a href="tel:112">112</a>. Elternnotruf: <a href="tel:0848354555">0848 35 45 55</a>.</p></div>
+</section>
+</div>
+
+<div class="page" data-page="impressum" hidden>
+<section class="legal">
+<p class="eyebrow">Impressum</p>
+<h1>Wer hinter dieser Website steht.</h1>
+<dl class="facts">
+<dt>Betreiber</dt><dd>1fach GmbH</dd>
+<dt>Adresse</dt><dd>Seestrasse 6<br>2572 Sutz<br>Schweiz</dd>
+<dt>E-Mail</dt><dd><a href="mailto:info@1fach.ch">info@1fach.ch</a></dd>
+<dt>Telefon</dt><dd><a href="tel:+41791981111">+41 79 198 11 11</a></dd>
+<dt>Verantwortlich</dt><dd>Christoph Geiser</dd>
+<dt>UID</dt><dd>CHE-132.516.656</dd>
+<dt>Hosting</dt><dd>Google Cloud, Region Zürich (Schweiz)</dd>
+</dl>
+<h2>Haftung für Inhalte</h2>
+<p>Die Inhalte dieser Website wurden sorgfältig erstellt. Sie ersetzen keine persönliche, medizinische oder psychologische Beratung. Für Inhalte verlinkter Websites sind deren Betreiber verantwortlich.</p>
+<h2>Urheberrechte</h2>
+<p>Die Rechte an Texten und Gestaltung dieser Website liegen beim Betreiber. Die Schrift Figtree steht unter der SIL Open Font License.</p>
+<p class="stand">Stand: 4. Dezember 2026</p>
+</section>
+</div>
+
+<div class="page" data-page="datenschutz" hidden>
+<section class="legal">
+<p class="eyebrow">Datenschutz</p>
+<h1>Was mit deinen Daten geschieht.</h1>
+<p class="draft">Testversion: Die Angaben in eckigen Klammern werden vor der öffentlichen Freischaltung ergänzt. Diese Erklärung ist noch nicht rechtlich geprüft.</p>
+<p class="lead">Wir bearbeiten so wenige Personendaten wie möglich. Diese Website setzt keine Cookies, verwendet kein Tracking und lädt keine Inhalte von fremden Servern.</p>
+
+<h2>1. Verantwortlich</h2>
+<p>1fach GmbH, Seestrasse 6, 2572 Sutz, Schweiz. Verantwortlich: Christoph Geiser. E-Mail: <a href="mailto:info@1fach.ch">info@1fach.ch</a>. An diese Adresse richtest du alle Fragen zum Datenschutz.</p>
+
+<h2>2. Besuch der Website</h2>
+<p>Die Website läuft bei Google Cloud (Dienst «Cloud Run») in der Region Zürich, Schweiz. Bei jedem Aufruf entstehen technisch notwendige Verbindungsdaten: IP-Adresse, Datum und Uhrzeit, aufgerufene Adresse, Browser und Betriebssystem. Sie dienen dem Betrieb und der Sicherheit der Website und werden in den Protokollen von Google Cloud gespeichert, [Aufbewahrungsdauer gemäss Einstellung, Standard 30 Tage].</p>
+<p>Google ist für uns Auftragsbearbeiterin. [Prüfen und ergänzen: Vertragspartner bei Google, mögliche Zugriffe aus dem Ausland (z. B. USA) und die vereinbarten Garantien.]</p>
+<p>Schriften und alle anderen Dateien liegen auf unserem eigenen Server. Wir setzen keine Cookies und messen keine Besuche.</p>
+
+<h2>3. Anmeldung zum Pilot</h2>
+<p><strong>Welche Daten:</strong> Vorname, E-Mail-Adresse, Altersgruppe deines Kindes, ob du ein iPhone hast, freiwillig die Postleitzahl und wie du von THE’O erfahren hast, dazu Datum und Uhrzeit der Anmeldung und deine Einwilligung. Wir fragen nicht nach dem Namen deines Kindes und nicht nach Gesundheitsangaben.</p>
+<p><strong>Wozu:</strong> um mit dir Kontakt für den Pilot aufzunehmen, zu prüfen, ob die Teilnahme passt, und dich über spätere Phasen zu informieren, wenn sie jetzt nicht passt.</p>
+<p><strong>Wie:</strong> Die Angaben werden verschlüsselt an unseren Server übermittelt und von dort als E-Mail an <a href="mailto:info@1fach.ch">info@1fach.ch</a> geschickt. Auf dem Webserver speichern wir sie nicht. Wenn eingerichtet, erhältst du eine Bestätigung an deine E-Mail-Adresse. Das Postfach info@1fach.ch betreibt für uns ein E-Mail-Anbieter als Auftragsbearbeiter.</p>
+<p><strong>Wie lange:</strong> [bis zum Ende des Pilots und danach höchstens x Monate]. Wenn du auf der Liste für spätere Phasen stehst: [bis du dich abmeldest, höchstens x Monate].</p>
+<p><strong>Rechtsgrundlage:</strong> deine Einwilligung. Du kannst sie jederzeit per E-Mail widerrufen.</p>
+
+<h2>4. Teilnahme am Pilot</h2>
+<p>Welche Daten die App und die Gespräche im Pilot erfassen, erklären wir dir vor der Teilnahme beim Kennenlernen, und du entscheidest dann über deine Einwilligung. [Text folgt mit dem Datenschutzkonzept des Pilots.]</p>
+
+<h2>5. Kontakt per E-Mail</h2>
+<p>Wenn du uns schreibst, bearbeiten wir deine Nachricht und deine E-Mail-Adresse, um zu antworten. [Aufbewahrungsdauer ergänzen.]</p>
+
+<h2>6. Links zu anderen Websites und Instagram</h2>
+<p>Links zu Quellen und zu unserem Instagram-Profil @theo.familie öffnen andere Websites erst, wenn du sie antippst. Diese Website bindet keine Inhalte von Instagram ein. Auf Instagram gelten die Datenschutzbestimmungen von Meta.</p>
+
+<h2>7. Deine Rechte</h2>
+<p>Du kannst jederzeit Auskunft über deine Daten verlangen, sie berichtigen oder löschen lassen und deine Einwilligung widerrufen. Schreib dazu an <a href="mailto:info@1fach.ch">info@1fach.ch</a>. Du kannst dich auch an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) wenden.</p>
+
+<h2>8. Änderungen</h2>
+<p>Wir passen diese Erklärung an, wenn sich die Website oder der Pilot ändert. Es gilt die hier veröffentlichte Fassung.</p>
+<p class="stand">Stand: 4. Dezember 2026</p>
+</section>
+</div>
+
 </main>
 
 <footer class="ftr">
@@ -719,76 +805,14 @@ details[open] summary::after{content:'–'}
 <a href="#datenschutz">Datenschutz</a>
 <a href="#impressum">Impressum</a>
 <a href="#fr">Français</a>
+<a href="https://www.instagram.com/theo.familie/" target="_blank" rel="noopener noreferrer">Instagram</a>
 </nav>
 </div>
 <div style="max-width: 1210px; margin: 0 auto; padding: 18px clamp(20px,4.5vw,48px) 32px; border-top: 1px solid rgba(246,244,236,.15); font-size: 13px; display: flex; flex-wrap: wrap; gap: 8px 24px">
 <span>© 2026 THE’O</span><span>Stand: [Datum]</span><span>Keine Tracking-Cookies</span>
 </div>
 </footer>
-<div class="proto-note" aria-hidden="true">Prototyp · Stand 03.12.2026</div>
 
-<script>
-(function(){
-  var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
-  var ids = pages.map(function(p){ return p.getAttribute('data-page'); });
-  var hdr = document.getElementById('hdr'), burger = document.getElementById('burger');
-  var current = 'start';
-  function show(id){
-    current = id;
-    pages.forEach(function(p){ p.hidden = p.getAttribute('data-page') !== id; });
-    document.querySelectorAll('.nav a, .mnav a').forEach(function(a){
-      if (a.getAttribute('href') === '#' + id) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
-    });
-    var t = document.querySelector('.page[data-page="'+id+'"] h1');
-    document.title = 'THE’O · ' + (t ? t.textContent.trim().slice(0,60) : 'Prototyp');
-  }
-  function route(){
-    var h = (location.hash || '#start').slice(1);
-    hdr.classList.remove('open'); burger.setAttribute('aria-expanded','false');
-    if (ids.indexOf(h) >= 0){ show(h); window.scrollTo(0,0); return; }
-    // Anker innerhalb einer Seite: passende Seite zeigen und hinscrollen
-    var el = document.getElementById(h);
-    if (el){
-      var pg = el.closest('.page');
-      if (pg && pg.hidden) show(pg.getAttribute('data-page'));
-      setTimeout(function(){ el.scrollIntoView({behavior:'smooth', block:'start'}); }, 0);
-      return;
-    }
-    show('start'); window.scrollTo(0,0);
-  }
-  window.addEventListener('hashchange', route);
-  burger.addEventListener('click', function(){
-    var o = hdr.classList.toggle('open'); burger.setAttribute('aria-expanded', o ? 'true' : 'false');
-  });
-  route();
-
-  // Anmeldeformular (Prototyp: nichts wird gesendet)
-  var f = document.getElementById('pilotForm'); if (!f) return;
-  var okFit = document.getElementById('okFit'), okLater = document.getElementById('okLater'), alertBox = document.getElementById('fAlert');
-  function setErr(name, bad){
-    var e = f.querySelector('[data-err="'+name+'"]'); if (e) e.hidden = !bad;
-    var box = e && e.closest('.fld'); if (box) box.classList.toggle('bad', bad);
-  }
-  f.addEventListener('submit', function(ev){
-    ev.preventDefault();
-    var d = new FormData(f);
-    var name = (d.get('vorname')||'').trim(), email = (d.get('email')||'').trim();
-    var alter = d.get('alter'), iphone = d.get('iphone'), consent = !!d.get('consent');
-    var checks = { vorname: !name, email: !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email), alter: !alter, iphone: !iphone, consent: !consent };
-    var any = false;
-    Object.keys(checks).forEach(function(k){ setErr(k, checks[k]); any = any || checks[k]; });
-    alertBox.hidden = !any;
-    if (any){ alertBox.scrollIntoView({behavior:'smooth', block:'center'}); return; }
-    document.querySelectorAll('[data-out="name"]').forEach(function(s){ s.textContent = name; });
-    document.querySelectorAll('[data-out="email"]').forEach(function(s){ s.textContent = email; });
-    var fit = alter !== 'anders' && iphone === 'ja';
-    f.hidden = true; okFit.hidden = !fit; okLater.hidden = fit;
-    document.getElementById('anmelden').scrollIntoView({behavior:'smooth', block:'start'});
-  });
-  document.querySelectorAll('[data-edit]').forEach(function(b){
-    b.addEventListener('click', function(){ f.hidden = false; okFit.hidden = true; okLater.hidden = true; });
-  });
-})();
-</script>
+<script src="app.js"></script>
 </body>
 </html>
