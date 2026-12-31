@@ -80,3 +80,24 @@
     b.addEventListener('click', function () { f.hidden = false; okFit.hidden = true; okLater.hidden = true; });
   });
 })();
+
+// Beispiel: Moment wählen
+(function () {
+  var box = document.getElementById('exMoments'); if (!box) return;
+  var M = {
+    morgen: { head: 'Mitteilung · Gleich geht’s los · 7:15', satz: '«Ich hol dich nach dem Zvieri ab.»', step: 'Sag genau, wann du kommst. Dann kurz tschüss.', woher: false },
+    wiedersehen: { head: 'Mitteilung · Gleich Wiedersehen · 16:30', satz: '«Ich hab mich auf dich gefreut.»', step: 'Erst auf Augenhöhe. Dann die Jacke.', woher: true },
+    anziehen: { head: 'Mitteilung · Gleich Anziehen', satz: '«Zuerst die Hose, dann das Shirt.»', step: '', woher: false }
+  };
+  var head = document.getElementById('exHead'), satz = document.getElementById('exSatz'), step = document.getElementById('exStep');
+  var wb = document.getElementById('exWoherBtn'), w = document.getElementById('exWoher');
+  function pick(k) {
+    var m = M[k];
+    box.querySelectorAll('.ex-m').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-m') === k ? 'true' : 'false'); });
+    head.textContent = m.head; satz.textContent = m.satz; step.textContent = m.step; step.hidden = !m.step;
+    wb.hidden = !m.woher; w.hidden = true; wb.setAttribute('aria-expanded', 'false');
+  }
+  box.addEventListener('click', function (e) { var b = e.target.closest('.ex-m'); if (b) pick(b.getAttribute('data-m')); });
+  wb.addEventListener('click', function () { var o = w.hidden; w.hidden = !o; wb.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+  pick('morgen');
+})();

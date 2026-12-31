@@ -1,6 +1,6 @@
 # THE'O · Website (Pilot)
 
-Statische Website aus dem Deploy-Paket vom 04.12.2026. Startseite: `index.html`.
+Statische Website, Inhalt angepasst an «THE’O kommt zu dir» (Momente und Mitteilungen), Stand 31.12.2026. Startseite: `index.html`.
 
 ## Auf GitHub Pages veröffentlichen
 1. Neues Repository auf GitHub anlegen (z. B. `theo-website`).
